@@ -1,0 +1,7 @@
+CREATE VIRTUAL TABLE verses_search USING fts5(
+    text,
+    context,
+    book,
+    content='verses',
+    content_rowid='id'
+);
